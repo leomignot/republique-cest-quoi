@@ -50,7 +50,7 @@ Sorties intermédiaires (`data/interim/`) : `1_1_extract_{15,16}.csv` → `1_2_e
 
 -->
 
-**TODO**: `run_pipeline.*` ne lance pour l'instant que les étapes `1_1` à `3_1` ; `4_1`-`5_1`-`5_2` s'exécutent à part + enjeu clé API
+**TODO**: `run_pipeline.*` ne lance pour l'instant que les étapes `1_1` à `3_1` puis `5_1`-`5_2` (qui nécessitent soit un accès ollama, soit les embeddings qui seront fournis = TODO). Il ignore `4_1` et stats pour l'instant
 
 Fichiers `test_*` dans `scripts/` et `notebooks/` : essais exploratoires, hors pipeline.
 
@@ -59,12 +59,26 @@ Fichiers `test_*` dans `scripts/` et `notebooks/` : essais exploratoires, hors p
 **TODO:** stabiliser l'env + pipeline une fois analyse stabilisée
 
 ```bash
+# 1. Cloner le dépôt
 git clone https://github.com/leomignot/republique-cest-quoi.git
 cd republique-cest-quoi
-# TODO : environnement Python (uv ou conda) à stabiliser ; en attendant, installer les dépendances à la main
-# télécharger les XML (voir « Données ») dans data/raw/15-xml et data/raw/16-xml
-# + fichiers Datan (députés) dans data/raw/ : en attente d'autorisation de mise à disposition (étape 2_3)
-python run_pipeline.py   # ou ./run_pipeline.sh (journal dans logs/)
+
+# 2. Installer l'environnement exact figé dans uv.lock
+uv sync --locked
+
+# 3. Télécharger les données
+#    - XML de l'AN dans data/raw/15-xml et data/raw/16-xml
+#    - fichiers Datan (députés) dans data/raw/ (étape 2_3, accès à autoriser) # TODO
+#    - fichiers embeddings etc. pour reproductibilité # TODO
+
+# 4. Lancer le pipeline
+uv run python run_pipeline.py
+
+# Variante avec le script shell (journal dans logs/)
+uv run bash run_pipeline.sh
+
+# Alternative : activer l'environnement pour une session interactive
+source .venv/bin/activate
 ```
 
 ## Structure
