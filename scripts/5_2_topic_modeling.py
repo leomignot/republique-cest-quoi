@@ -545,7 +545,7 @@ print(
     m.topic_embeddings_.shape,
     " -> [attendu : (n_topics + 1, 4096)]",
 )
-# permet de tester trheshold = l'effet du seuil sur le nombre de textes déplacés hors outliers
+# permet de tester threshold = l'effet du seuil sur le nombre de textes déplacés hors outliers
 for t in (0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9):
     nt = m.reduce_outliers(
         docs,
@@ -606,12 +606,13 @@ reduced_embeddings = UMAP(
 
 # %%
 # ici tu mets le modele de référence
-topic_model_n1.visualize_documents(
+topic_model_n2.visualize_documents(
     docs,
     reduced_embeddings=reduced_embeddings,
     # embeddings=precomputed_embeddings, # sinon repartir direct mais bougera un peu à chaque fois
     hide_document_hover=True,
     hide_annotations=True,
+    # custom_labels=True
 )
 
 # %%
