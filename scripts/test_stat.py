@@ -605,14 +605,3 @@ fig.update_layout(
 
 fig.show()
 
-
-# %%
-df["nom_orateur_clean"].str.contains("Poulliat").sum()
-
-# %%
-poupou = df[df["nom_orateur_clean"].str.contains("Poulliat") == True]
-
-# %%
-poupou["texte"].to_csv("poupou.csv")
-
-# %%
