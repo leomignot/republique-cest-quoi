@@ -300,7 +300,7 @@ dep = (
     .agg(
         interventions=("uid", "count"),
         mentions=("nombre_mentions_repu", "sum"),
-        mots=("len_texte_brut", "sum"), # TODO : NOPE CORRIGER
+        mots=("len_texte_brut", "sum"),  # TODO : NOPE CORRIGER
     )
     .reset_index()
 )
