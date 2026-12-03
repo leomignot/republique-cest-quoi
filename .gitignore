@@ -39,6 +39,7 @@ data/
 biblio/
 logs/
 backup/
+site/
 
 # Ignorer les modèles, sauf les artefacts BERTopic conservés
 models/*
