@@ -41,6 +41,19 @@ logs/
 backup/
 site/
 
+# Site de démonstration (GitHub Pages) : ré-autoriser le site et ses données.
+# `data/` ignore aussi `site/data/`, d'où les exceptions explicites.
+!site/
+!site/**
+!site/data/
+!site/data/**
+
+# ... mais pas les artefacts locaux du site
+site/__pycache__/
+site/**/__pycache__/
+site/**/*.pyc
+site/**/.DS_Store
+
 # Ignorer les modèles, sauf les artefacts BERTopic conservés
 models/*
 !models/bertopic/
