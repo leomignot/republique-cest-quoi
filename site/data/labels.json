@@ -1,0 +1,236 @@
+{
+  "groupes": {
+    "LFI": {
+      "public": "La France insoumise",
+      "bloc": "Gauche"
+    },
+    "GDR": {
+      "public": "Gauche démocrate et républicaine",
+      "bloc": "Gauche"
+    },
+    "SOC-A": {
+      "public": "Socialistes et apparentés",
+      "bloc": "Gauche"
+    },
+    "ECO": {
+      "public": "Écologistes",
+      "bloc": "Gauche"
+    },
+    "EDS": {
+      "public": "Écologie démocratie solidarité",
+      "bloc": "Gauche"
+    },
+    "LAREM": {
+      "public": "LREM / Renaissance (majorité présidentielle)",
+      "bloc": "Centre"
+    },
+    "DEM": {
+      "public": "Démocrates (MoDem)",
+      "bloc": "Centre"
+    },
+    "HOR": {
+      "public": "Horizons",
+      "bloc": "Centre"
+    },
+    "AGIR-E": {
+      "public": "Agir ensemble",
+      "bloc": "Centre"
+    },
+    "UDI": {
+      "public": "UDI",
+      "bloc": "Centre"
+    },
+    "LIOT": {
+      "public": "Libertés, indépendance, outre-mer et territoires",
+      "bloc": "Centre"
+    },
+    "LR": {
+      "public": "Les Républicains",
+      "bloc": "Droite"
+    },
+    "RN": {
+      "public": "Rassemblement national",
+      "bloc": "Extrême droite"
+    },
+    "GOUV": {
+      "public": "Gouvernement",
+      "bloc": "Gouvernement"
+    },
+    "NI": {
+      "public": "Non inscrits",
+      "bloc": "Autres"
+    },
+    "Externe": {
+      "public": "Orateurs externes",
+      "bloc": "Autres"
+    },
+    "Non renseigné": {
+      "public": "Non renseigné",
+      "bloc": "Autres"
+    }
+  },
+  "themes_niveau1": {
+    "-1_Outliers": {
+      "public": "Non classés",
+      "research": "-1_Outliers"
+    },
+    "Démocratie parlementaire": {
+      "public": "La vie parlementaire",
+      "research": "Démocratie parlementaire"
+    },
+    "Budget/État-providence": {
+      "public": "Budget et services publics",
+      "research": "Budget/État-providence"
+    },
+    "Enjeux à dimension historique et culturelle": {
+      "public": "Histoire, mémoire et valeurs",
+      "research": "Enjeux à dimension historique et culturelle"
+    },
+    "Religion(s) (Islamophobie républicaine)": {
+      "public": "Religions et laïcité",
+      "research": "Religion(s) (Islamophobie républicaine)"
+    },
+    "Réponse judiciaire (répression)": {
+      "public": "Justice et sécurité",
+      "research": "Réponse judiciaire (répression)"
+    },
+    "Politique locale": {
+      "public": "Politique locale",
+      "research": "Politique locale"
+    },
+    "École": {
+      "public": "École et éducation",
+      "research": "École"
+    },
+    "Discriminations/inégalités": {
+      "public": "Discriminations et inégalités",
+      "research": "Discriminations/inégalités"
+    },
+    "Échelle (inter)nationale": {
+      "public": "International, outre-mer et territoires",
+      "research": "Échelle (inter)nationale"
+    },
+    "Police (répression policière)": {
+      "public": "Police et maintien de l'ordre",
+      "research": "Police (répression policière)"
+    },
+    "Sécurité civile": {
+      "public": "Sécurité civile",
+      "research": "Sécurité civile"
+    }
+  },
+  "themes_niveau2": {
+    "-1_Outliers": {
+      "public": "-1_Outliers",
+      "research": "-1_Outliers"
+    },
+    "Affaires étrangères": {
+      "public": "Affaires étrangères",
+      "research": "Affaires étrangères"
+    },
+    "Agri-environnement": {
+      "public": "Agri-environnement",
+      "research": "Agri-environnement"
+    },
+    "Budget": {
+      "public": "Budget",
+      "research": "Budget"
+    },
+    "Censure/débats parlementaires": {
+      "public": "Censure/débats parlementaires",
+      "research": "Censure/débats parlementaires"
+    },
+    "Collectivités territoriales": {
+      "public": "Collectivités territoriales",
+      "research": "Collectivités territoriales"
+    },
+    "DOM-TOM": {
+      "public": "DOM-TOM",
+      "research": "DOM-TOM"
+    },
+    "Dicibilité de la haine en ligne (avec gros focus antisémitisme)": {
+      "public": "Dicibilité de la haine en ligne (avec gros focus antisémitisme)",
+      "research": "Dicibilité de la haine en ligne (avec gros focus antisémitisme)"
+    },
+    "Genre, race et sexualité": {
+      "public": "Genre, race et sexualité",
+      "research": "Genre, race et sexualité"
+    },
+    "Immigration-Asile": {
+      "public": "Immigration-Asile",
+      "research": "Immigration-Asile"
+    },
+    "Insertion professionnelle": {
+      "public": "Insertion professionnelle",
+      "research": "Insertion professionnelle"
+    },
+    "Institutions": {
+      "public": "Institutions",
+      "research": "Institutions"
+    },
+    "Instruction/autorité": {
+      "public": "Instruction/autorité",
+      "research": "Instruction/autorité"
+    },
+    "Justice": {
+      "public": "Justice",
+      "research": "Justice"
+    },
+    "Maintien de l’ordre en manifestation": {
+      "public": "Maintien de l’ordre en manifestation",
+      "research": "Maintien de l’ordre en manifestation"
+    },
+    "Mineurs": {
+      "public": "Mineurs",
+      "research": "Mineurs"
+    },
+    "Quartiers (dont armement police municipale, etc)": {
+      "public": "Quartiers (dont armement police municipale, etc)",
+      "research": "Quartiers (dont armement police municipale, etc)"
+    },
+    "Radicalisation X": {
+      "public": "Radicalisation X",
+      "research": "Radicalisation X"
+    },
+    "Reconnaissance de la diversité (en République)": {
+      "public": "Reconnaissance de la diversité (en République)",
+      "research": "Reconnaissance de la diversité (en République)"
+    },
+    "Réformes constitutionnelles q° territoriales": {
+      "public": "Réformes constitutionnelles q° territoriales",
+      "research": "Réformes constitutionnelles q° territoriales"
+    },
+    "Service public": {
+      "public": "Service public",
+      "research": "Service public"
+    },
+    "Surveillance/contrôle": {
+      "public": "Surveillance/contrôle",
+      "research": "Surveillance/contrôle"
+    },
+    "Sécurité civile": {
+      "public": "Sécurité civile",
+      "research": "Sécurité civile"
+    },
+    "Valeurs (incantation)": {
+      "public": "Valeurs (incantation)",
+      "research": "Valeurs (incantation)"
+    },
+    "Visibilité religieuse (musulmane)": {
+      "public": "Visibilité religieuse (musulmane)",
+      "research": "Visibilité religieuse (musulmane)"
+    },
+    "ZAD/Émeutes": {
+      "public": "ZAD/Émeutes",
+      "research": "ZAD/Émeutes"
+    },
+    "Éducation": {
+      "public": "Éducation",
+      "research": "Éducation"
+    },
+    "Élections": {
+      "public": "Élections",
+      "research": "Élections"
+    }
+  }
+}

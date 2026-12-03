@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Méthode, définitions, sources et limites de l’exploration des mentions de « République » à l’Assemblée nationale."
+    />
+    <title>Méthode — La République à l’Assemblée</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body data-page="methode">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">R</span>
+          <span>
+            <strong>La République à l’Assemblée</strong>
+            <small>2017–2024 · exploration lexicale</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="index.html#cadrage">Cadrage</a>
+          <a href="index.html#groupes">Groupes</a>
+          <a href="index.html#orateurs">Orateurs</a>
+          <a href="index.html#themes">Thèmes</a>
+          <a href="explorer.html">Explorer</a>
+          <a href="methode.html" aria-current="page">Méthode</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" class="shell page prose">
+      <div class="page-head">
+        <p class="eyebrow">Méthode</p>
+        <h1>Ce que le site mesure — et ce qu’il ne mesure pas</h1>
+        <p class="lede">
+          Une exploration lexicale des comptes rendus des débats de l’Assemblée
+          nationale. L’objectif est de décrire des usages du mot
+          « République », pas de classer les acteurs selon leur attachement à la
+          République.
+        </p>
+      </div>
+
+      <section>
+        <h2>1. Corpus</h2>
+        <p>
+          Les données proviennent des comptes rendus des débats en séance
+          publique publiés en open data par l’Assemblée nationale, pour les 15e
+          (2017–2022) et 16e (2022–2024) législatures. Le corpus du site
+          s’arrête au 7 juin 2024.
+        </p>
+        <p>
+          Après extraction, fusion des législatures, regroupement des
+          interventions interrompues, filtrage et appariement des acteurs, le
+          dénominateur contient <strong>517 023 interventions</strong>. Parmi
+          elles, <strong>10 831</strong> contiennent au moins une mention
+          validée de « République », soit <strong>2,1 %</strong>, pour
+          <strong>18 654 occurrences</strong> de la famille « républi* ».
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Définitions</h2>
+        <dl class="definitions">
+          <dt>Intervention</dt>
+          <dd>
+            Une prise de parole continue d’un même acteur dans un point de
+            l’ordre du jour, après regroupement des fragments interrompus.
+          </dd>
+          <dt>Mention</dt>
+          <dd>
+            Une intervention contenant au moins une occurrence validée de la
+            famille « républi* » (hors faux positifs identifiés par le
+            pipeline).
+          </dd>
+          <dt>Occurrence</dt>
+          <dd>
+            Chaque apparition d’une forme de la famille « républi* » dans une
+            intervention. Une intervention peut contenir plusieurs occurrences.
+          </dd>
+          <dt>Taux</dt>
+          <dd>
+            Nombre d’interventions avec mention divisé par le nombre total
+            d’interventions de l’acteur ou du groupe. C’est l’indicateur
+            principal, car il ne récompense pas mécaniquement les acteurs qui
+            parlent le plus.
+          </dd>
+          <dt>Diffusion</dt>
+          <dd>
+            Part des orateurs d’un groupe ayant au moins une mention. Elle
+            distingue un groupe où tout le monde mentionne le mot d’un groupe
+            où quelques orateurs le portent.
+          </dd>
+          <dt>Gini</dt>
+          <dd>
+            Mesure de concentration des mentions entre orateurs. Plus il est
+            proche de 1, plus les mentions sont concentrées sur peu d’acteurs.
+          </dd>
+          <dt>Intervalle de Wilson</dt>
+          <dd>
+            Intervalle de confiance à 95 % pour une proportion, adapté aux
+            petits effectifs. Il est affiché pour éviter de surinterpréter un
+            taux calculé sur peu d’interventions.
+          </dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>3. Groupes et affiliations</h2>
+        <p>
+          Les groupes sont harmonisés à partir de l’affiliation parlementaire à
+          la date de l’intervention, complétée par l’appartenance
+          gouvernementale. Un ministre est donc classé « Gouvernement » même
+          lorsqu’il est aussi député. Les interventions collectives
+          (« un député du groupe… ») sont exclues des classements individuels.
+        </p>
+        <p class="small-note">
+          Les regroupements en familles politiques sont indicatifs et servent
+          uniquement à colorer les graphiques. Ils ne constituent pas une
+          classification analytique.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table" id="table-groupes-methode">
+            <thead>
+              <tr>
+                <th scope="col">Libellé public</th>
+                <th scope="col">Étiquette de recherche</th>
+                <th scope="col">Famille indicative</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Thèmes</h2>
+        <p>
+          Les thèmes proviennent d’un topic modeling BERTopic conduit sur les
+          10 831 interventions. Le site utilise les catégories de niveau 1,
+          avec un libellé public simplifié et le libellé de recherche exact.
+          Les mentions non classées (<span id="outliers-count">2 279</span>,
+          soit environ 21 %) sont conservées comme catégorie à part entière.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table" id="table-themes-methode">
+            <thead>
+              <tr>
+                <th scope="col">Libellé public</th>
+                <th scope="col">Libellé de recherche</th>
+                <th scope="col" class="num">Mentions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>5. Limites</h2>
+        <ul class="limits">
+          <li>
+            <strong>Mesure lexicale.</strong> Compter le mot « République » ne
+            mesure ni l’attachement, ni la qualité d’un discours républicain.
+            Le mot peut être invoqué pour défendre, critiquer ou contester.
+          </li>
+          <li>
+            <strong>Effet des sujets débattus.</strong> Un groupe peut parler
+            davantage de la République parce qu’il est davantage engagé dans les
+            débats constitutionnels, territoriaux ou mémoriels.
+          </li>
+          <li>
+            <strong>Hétérogénéité interne.</strong> Les moyennes par groupe
+            masquent des écarts importants entre orateurs. Les graphiques
+            individuels sont donc indispensables.
+          </li>
+          <li>
+            <strong>Période.</strong> La 16e législature s’arrête en juin 2024
+            dans ce corpus ; les comparaisons entre législatures doivent être
+            présentées avec prudence.
+          </li>
+          <li>
+            <strong>Thèmes exploratoires.</strong> Le topic modeling n’est pas
+            stabilisé ; les libellés sont des catégories de travail. Une partie
+            des mentions reste non classée.
+          </li>
+          <li>
+            <strong>Données d’affiliation.</strong> Certaines informations
+            proviennent de fichiers Datan dont la mise à disposition est en
+            attente d’autorisation. Le site n’expose pas ces fichiers bruts :
+            il publie des agrégats et des extraits de débats publics.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Sources et projet</h2>
+        <p>
+          Comptes rendus des débats en séance publique, Assemblée nationale
+          (open data) :
+          <a
+            href="https://data.assemblee-nationale.fr/archives-anterieures/archives-15e/debats-en-seance-publique"
+            >15e législature</a
+          >
+          ·
+          <a href="https://data.assemblee-nationale.fr/archives-16e/debats"
+            >16e législature</a
+          >. Contrôles de cohérence : NosDéputés.fr (Regards Citoyens).
+        </p>
+        <p>
+          Projet de recherche collaboratif entre Léo Mignot et Matthias Levalet
+          (Centre Émile Durkheim), initié dans le cadre de SICSS-Paris 2025.
+          Résultats exploratoires, non stabilisés.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Snapshot</h2>
+        <div class="snapshot" id="snapshot">
+          <p>Chargement des métadonnées…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>
+          <strong>La République à l’Assemblée</strong> · snapshot
+          <span id="footer-version">v1</span> ·
+          <span id="footer-date">date inconnue</span>
+        </p>
+        <p class="footer-links">
+          <a href="index.html">Retour au récit</a>
+          <a href="explorer.html">Explorer les interventions</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

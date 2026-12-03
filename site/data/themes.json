@@ -1,0 +1,741 @@
+{
+  "niveau1": [
+    {
+      "id": "-1_Outliers",
+      "label_public": "Non classés",
+      "label_research": "-1_Outliers",
+      "n": 2279,
+      "part": 21.041,
+      "by_leg": {
+        "15": 1672,
+        "16": 607
+      },
+      "by_groupe": {
+        "GOUV": 382,
+        "LFI": 364,
+        "LR": 352,
+        "LAREM": 306,
+        "GDR": 207,
+        "SOC-A": 189,
+        "DEM": 114,
+        "RN": 72,
+        "UDI": 69,
+        "ECO": 69,
+        "LIOT": 63,
+        "NI": 46,
+        "AGIR-E": 24,
+        "HOR": 9,
+        "Externe": 8,
+        "EDS": 5
+      }
+    },
+    {
+      "id": "Démocratie parlementaire",
+      "label_public": "La vie parlementaire",
+      "label_research": "Démocratie parlementaire",
+      "n": 1383,
+      "part": 12.769,
+      "by_leg": {
+        "15": 1049,
+        "16": 334
+      },
+      "by_groupe": {
+        "LFI": 244,
+        "LR": 206,
+        "GDR": 173,
+        "GOUV": 168,
+        "LAREM": 131,
+        "SOC-A": 123,
+        "DEM": 81,
+        "UDI": 53,
+        "LIOT": 50,
+        "RN": 49,
+        "NI": 37,
+        "ECO": 36,
+        "AGIR-E": 15,
+        "HOR": 13,
+        "EDS": 4
+      }
+    },
+    {
+      "id": "Budget/État-providence",
+      "label_public": "Budget et services publics",
+      "label_research": "Budget/État-providence",
+      "n": 1257,
+      "part": 11.606,
+      "by_leg": {
+        "15": 971,
+        "16": 286
+      },
+      "by_groupe": {
+        "LFI": 274,
+        "GOUV": 214,
+        "GDR": 165,
+        "LAREM": 151,
+        "LR": 136,
+        "SOC-A": 122,
+        "DEM": 58,
+        "UDI": 38,
+        "RN": 29,
+        "LIOT": 25,
+        "ECO": 23,
+        "NI": 9,
+        "AGIR-E": 5,
+        "HOR": 5,
+        "Externe": 2,
+        "EDS": 1
+      }
+    },
+    {
+      "id": "Enjeux à dimension historique et culturelle",
+      "label_public": "Histoire, mémoire et valeurs",
+      "label_research": "Enjeux à dimension historique et culturelle",
+      "n": 1190,
+      "part": 10.987,
+      "by_leg": {
+        "15": 846,
+        "16": 344
+      },
+      "by_groupe": {
+        "LR": 233,
+        "LFI": 197,
+        "LAREM": 176,
+        "GOUV": 155,
+        "SOC-A": 79,
+        "DEM": 68,
+        "LIOT": 60,
+        "GDR": 56,
+        "UDI": 49,
+        "RN": 45,
+        "ECO": 27,
+        "NI": 20,
+        "HOR": 10,
+        "AGIR-E": 8,
+        "Inconnu": 6,
+        "Externe": 1
+      }
+    },
+    {
+      "id": "Religion(s) (Islamophobie républicaine)",
+      "label_public": "Religions et laïcité",
+      "label_research": "Religion(s) (Islamophobie républicaine)",
+      "n": 1007,
+      "part": 9.297,
+      "by_leg": {
+        "15": 850,
+        "16": 157
+      },
+      "by_groupe": {
+        "LAREM": 239,
+        "GOUV": 202,
+        "LR": 176,
+        "LFI": 79,
+        "DEM": 67,
+        "GDR": 53,
+        "SOC-A": 49,
+        "LIOT": 31,
+        "RN": 30,
+        "AGIR-E": 26,
+        "UDI": 22,
+        "NI": 10,
+        "HOR": 9,
+        "ECO": 8,
+        "Externe": 6
+      }
+    },
+    {
+      "id": "Réponse judiciaire (répression)",
+      "label_public": "Justice et sécurité",
+      "label_research": "Réponse judiciaire (répression)",
+      "n": 949,
+      "part": 8.762,
+      "by_leg": {
+        "15": 627,
+        "16": 322
+      },
+      "by_groupe": {
+        "GOUV": 171,
+        "LR": 160,
+        "LFI": 152,
+        "LAREM": 136,
+        "GDR": 83,
+        "DEM": 52,
+        "SOC-A": 42,
+        "RN": 39,
+        "ECO": 34,
+        "UDI": 27,
+        "AGIR-E": 15,
+        "LIOT": 13,
+        "HOR": 12,
+        "NI": 10,
+        "Externe": 2,
+        "EDS": 1
+      }
+    },
+    {
+      "id": "Politique locale",
+      "label_public": "Politique locale",
+      "label_research": "Politique locale",
+      "n": 707,
+      "part": 6.528,
+      "by_leg": {
+        "15": 511,
+        "16": 196
+      },
+      "by_groupe": {
+        "GOUV": 115,
+        "GDR": 115,
+        "LFI": 91,
+        "LR": 78,
+        "LAREM": 77,
+        "SOC-A": 69,
+        "UDI": 37,
+        "LIOT": 35,
+        "DEM": 34,
+        "RN": 17,
+        "ECO": 12,
+        "HOR": 11,
+        "NI": 10,
+        "AGIR-E": 3,
+        "Externe": 3
+      }
+    },
+    {
+      "id": "École",
+      "label_public": "École et éducation",
+      "label_research": "École",
+      "n": 542,
+      "part": 5.004,
+      "by_leg": {
+        "15": 411,
+        "16": 131
+      },
+      "by_groupe": {
+        "LAREM": 114,
+        "GOUV": 91,
+        "LR": 69,
+        "LFI": 63,
+        "SOC-A": 39,
+        "GDR": 34,
+        "DEM": 30,
+        "UDI": 23,
+        "RN": 20,
+        "ECO": 17,
+        "LIOT": 16,
+        "AGIR-E": 12,
+        "HOR": 9,
+        "NI": 4,
+        "EDS": 1
+      }
+    },
+    {
+      "id": "Discriminations/inégalités",
+      "label_public": "Discriminations et inégalités",
+      "label_research": "Discriminations/inégalités",
+      "n": 541,
+      "part": 4.995,
+      "by_leg": {
+        "15": 349,
+        "16": 192
+      },
+      "by_groupe": {
+        "GOUV": 101,
+        "LAREM": 101,
+        "LR": 68,
+        "LFI": 65,
+        "SOC-A": 47,
+        "GDR": 31,
+        "DEM": 29,
+        "UDI": 24,
+        "RN": 17,
+        "LIOT": 14,
+        "ECO": 14,
+        "NI": 11,
+        "HOR": 7,
+        "EDS": 6,
+        "AGIR-E": 6
+      }
+    },
+    {
+      "id": "Échelle (inter)nationale",
+      "label_public": "International, outre-mer et territoires",
+      "label_research": "Échelle (inter)nationale",
+      "n": 490,
+      "part": 4.524,
+      "by_leg": {
+        "15": 354,
+        "16": 136
+      },
+      "by_groupe": {
+        "GOUV": 89,
+        "LAREM": 78,
+        "LFI": 75,
+        "SOC-A": 56,
+        "LR": 47,
+        "GDR": 33,
+        "DEM": 24,
+        "NI": 20,
+        "LIOT": 19,
+        "UDI": 15,
+        "RN": 10,
+        "AGIR-E": 8,
+        "ECO": 8,
+        "HOR": 7,
+        "Externe": 1
+      }
+    },
+    {
+      "id": "Police (répression policière)",
+      "label_public": "Police et maintien de l'ordre",
+      "label_research": "Police (répression policière)",
+      "n": 454,
+      "part": 4.192,
+      "by_leg": {
+        "15": 346,
+        "16": 108
+      },
+      "by_groupe": {
+        "GOUV": 139,
+        "LFI": 76,
+        "LAREM": 59,
+        "LR": 39,
+        "SOC-A": 30,
+        "GDR": 29,
+        "UDI": 16,
+        "DEM": 14,
+        "ECO": 14,
+        "RN": 12,
+        "AGIR-E": 9,
+        "LIOT": 8,
+        "HOR": 4,
+        "NI": 2,
+        "Externe": 2,
+        "EDS": 1
+      }
+    },
+    {
+      "id": "Sécurité civile",
+      "label_public": "Sécurité civile",
+      "label_research": "Sécurité civile",
+      "n": 32,
+      "part": 0.295,
+      "by_leg": {
+        "15": 30,
+        "16": 2
+      },
+      "by_groupe": {
+        "LAREM": 7,
+        "GOUV": 6,
+        "LR": 5,
+        "SOC-A": 4,
+        "DEM": 3,
+        "LIOT": 2,
+        "AGIR-E": 2,
+        "GDR": 1,
+        "UDI": 1,
+        "ECO": 1
+      }
+    }
+  ],
+  "niveau2": [
+    {
+      "id": "-1_Outliers",
+      "parent": "-1_Outliers",
+      "n": 2279,
+      "part": 21.041
+    },
+    {
+      "id": "Censure/débats parlementaires",
+      "parent": "Démocratie parlementaire",
+      "n": 682,
+      "part": 6.297
+    },
+    {
+      "id": "Justice",
+      "parent": "Réponse judiciaire (répression)",
+      "n": 630,
+      "part": 5.817
+    },
+    {
+      "id": "Reconnaissance de la diversité (en République)",
+      "parent": "Enjeux à dimension historique et culturelle",
+      "n": 583,
+      "part": 5.383
+    },
+    {
+      "id": "Visibilité religieuse (musulmane)",
+      "parent": "Religion(s) (Islamophobie républicaine)",
+      "n": 545,
+      "part": 5.032
+    },
+    {
+      "id": "Service public",
+      "parent": "Budget/État-providence",
+      "n": 540,
+      "part": 4.986
+    },
+    {
+      "id": "Institutions",
+      "parent": "Démocratie parlementaire",
+      "n": 519,
+      "part": 4.792
+    },
+    {
+      "id": "Radicalisation X",
+      "parent": "Religion(s) (Islamophobie républicaine)",
+      "n": 462,
+      "part": 4.266
+    },
+    {
+      "id": "Collectivités territoriales",
+      "parent": "Politique locale",
+      "n": 455,
+      "part": 4.201
+    },
+    {
+      "id": "Valeurs (incantation)",
+      "parent": "Enjeux à dimension historique et culturelle",
+      "n": 450,
+      "part": 4.155
+    },
+    {
+      "id": "Budget",
+      "parent": "Budget/État-providence",
+      "n": 389,
+      "part": 3.592
+    },
+    {
+      "id": "Insertion professionnelle",
+      "parent": "Budget/État-providence",
+      "n": 328,
+      "part": 3.028
+    },
+    {
+      "id": "Genre, race et sexualité",
+      "parent": "Discriminations/inégalités",
+      "n": 303,
+      "part": 2.798
+    },
+    {
+      "id": "Instruction/autorité",
+      "parent": "École",
+      "n": 280,
+      "part": 2.585
+    },
+    {
+      "id": "Affaires étrangères",
+      "parent": "Échelle (inter)nationale",
+      "n": 277,
+      "part": 2.557
+    },
+    {
+      "id": "Éducation",
+      "parent": "École",
+      "n": 262,
+      "part": 2.419
+    },
+    {
+      "id": "DOM-TOM",
+      "parent": "Politique locale",
+      "n": 252,
+      "part": 2.327
+    },
+    {
+      "id": "Dicibilité de la haine en ligne (avec gros focus antisémitisme)",
+      "parent": "Discriminations/inégalités",
+      "n": 238,
+      "part": 2.197
+    },
+    {
+      "id": "Quartiers (dont armement police municipale, etc)",
+      "parent": "Police (répression policière)",
+      "n": 226,
+      "part": 2.087
+    },
+    {
+      "id": "Agri-environnement",
+      "parent": "Échelle (inter)nationale",
+      "n": 213,
+      "part": 1.967
+    },
+    {
+      "id": "Élections",
+      "parent": "Démocratie parlementaire",
+      "n": 182,
+      "part": 1.68
+    },
+    {
+      "id": "Réformes constitutionnelles q° territoriales",
+      "parent": "Enjeux à dimension historique et culturelle",
+      "n": 157,
+      "part": 1.45
+    },
+    {
+      "id": "Immigration-Asile",
+      "parent": "Réponse judiciaire (répression)",
+      "n": 143,
+      "part": 1.32
+    },
+    {
+      "id": "Surveillance/contrôle",
+      "parent": "Police (répression policière)",
+      "n": 130,
+      "part": 1.2
+    },
+    {
+      "id": "ZAD/Émeutes",
+      "parent": "Réponse judiciaire (répression)",
+      "n": 104,
+      "part": 0.96
+    },
+    {
+      "id": "Maintien de l’ordre en manifestation",
+      "parent": "Police (répression policière)",
+      "n": 98,
+      "part": 0.905
+    },
+    {
+      "id": "Mineurs",
+      "parent": "Réponse judiciaire (répression)",
+      "n": 72,
+      "part": 0.665
+    },
+    {
+      "id": "Sécurité civile",
+      "parent": "Sécurité civile",
+      "n": 32,
+      "part": 0.295
+    }
+  ],
+  "heatmap": {
+    "groupes": [
+      "LR",
+      "LAREM",
+      "GOUV",
+      "LFI",
+      "GDR",
+      "SOC-A",
+      "DEM",
+      "RN",
+      "UDI",
+      "LIOT",
+      "ECO",
+      "NI",
+      "HOR",
+      "AGIR-E"
+    ],
+    "themes": [
+      "-1_Outliers",
+      "Démocratie parlementaire",
+      "Budget/État-providence",
+      "Enjeux à dimension historique et culturelle",
+      "Religion(s) (Islamophobie républicaine)",
+      "Réponse judiciaire (répression)",
+      "Politique locale",
+      "École",
+      "Discriminations/inégalités",
+      "Échelle (inter)nationale",
+      "Police (répression policière)",
+      "Sécurité civile"
+    ],
+    "values": [
+      [
+        352,
+        206,
+        136,
+        233,
+        176,
+        160,
+        78,
+        69,
+        68,
+        47,
+        39,
+        5
+      ],
+      [
+        306,
+        131,
+        151,
+        176,
+        239,
+        136,
+        77,
+        114,
+        101,
+        78,
+        59,
+        7
+      ],
+      [
+        382,
+        168,
+        214,
+        155,
+        202,
+        171,
+        115,
+        91,
+        101,
+        89,
+        139,
+        6
+      ],
+      [
+        364,
+        244,
+        274,
+        197,
+        79,
+        152,
+        91,
+        63,
+        65,
+        75,
+        76,
+        0
+      ],
+      [
+        207,
+        173,
+        165,
+        56,
+        53,
+        83,
+        115,
+        34,
+        31,
+        33,
+        29,
+        1
+      ],
+      [
+        189,
+        123,
+        122,
+        79,
+        49,
+        42,
+        69,
+        39,
+        47,
+        56,
+        30,
+        4
+      ],
+      [
+        114,
+        81,
+        58,
+        68,
+        67,
+        52,
+        34,
+        30,
+        29,
+        24,
+        14,
+        3
+      ],
+      [
+        72,
+        49,
+        29,
+        45,
+        30,
+        39,
+        17,
+        20,
+        17,
+        10,
+        12,
+        0
+      ],
+      [
+        69,
+        53,
+        38,
+        49,
+        22,
+        27,
+        37,
+        23,
+        24,
+        15,
+        16,
+        1
+      ],
+      [
+        63,
+        50,
+        25,
+        60,
+        31,
+        13,
+        35,
+        16,
+        14,
+        19,
+        8,
+        2
+      ],
+      [
+        69,
+        36,
+        23,
+        27,
+        8,
+        34,
+        12,
+        17,
+        14,
+        8,
+        14,
+        1
+      ],
+      [
+        46,
+        37,
+        9,
+        20,
+        10,
+        10,
+        10,
+        4,
+        11,
+        20,
+        2,
+        0
+      ],
+      [
+        9,
+        13,
+        5,
+        10,
+        9,
+        12,
+        11,
+        9,
+        7,
+        7,
+        4,
+        0
+      ],
+      [
+        24,
+        15,
+        5,
+        8,
+        26,
+        15,
+        3,
+        12,
+        6,
+        8,
+        9,
+        2
+      ]
+    ]
+  },
+  "n_total": 10831
+}

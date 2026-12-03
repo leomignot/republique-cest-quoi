@@ -1,0 +1,32 @@
+{
+  "version": "v1-2017-2024",
+  "generated_at": "2026-12-03T18:32:14+00:00",
+  "source_commit": "77c9d4d",
+  "source_dirty": false,
+  "source_files": {
+    "denominateur": "data/interim/3_1_df_repu_proportion.csv",
+    "mentions": "data/interim/3_1_df_repu.csv",
+    "themes": "models/bertopic/df_with_topics.csv",
+    "libelles_themes": "models/bertopic/ref_topics.csv"
+  },
+  "date_min": "2017-06-27",
+  "date_max": "2024-06-07",
+  "legislatures": [
+    15,
+    16
+  ],
+  "n_interventions": 517023,
+  "n_avec_mention": 10831,
+  "n_occurrences": 18654,
+  "n_speakers": 1117,
+  "n_speakers_avec_mention": 858,
+  "n_outliers": 2279,
+  "seuil_orateurs_defaut": 50,
+  "notes": [
+    "Mesure lexicale : présence de la famille « républi* », pas un jugement politique.",
+    "Les interventions collectives (PA0) sont exclues des classements individuels.",
+    "Le Gouvernement est une catégorie distincte des groupes parlementaires.",
+    "La 16e législature s'arrête en juin 2024 dans ce corpus.",
+    "Les thèmes sont exploratoires ; 21 % des mentions restent non classées."
+  ]
+}

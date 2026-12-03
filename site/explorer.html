@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explorer les 10 831 interventions de l’Assemblée nationale mentionnant la République, 2017–2024."
+    />
+    <title>Explorer — La République à l’Assemblée</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script defer src="assets/plotly.min.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body data-page="explorer">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">R</span>
+          <span>
+            <strong>La République à l’Assemblée</strong>
+            <small>2017–2024 · exploration lexicale</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="index.html#cadrage">Cadrage</a>
+          <a href="index.html#groupes">Groupes</a>
+          <a href="index.html#orateurs">Orateurs</a>
+          <a href="index.html#themes">Thèmes</a>
+          <a href="explorer.html" aria-current="page">Explorer</a>
+          <a href="methode.html">Méthode</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" class="shell page">
+      <div class="page-head">
+        <p class="eyebrow">Explorateur</p>
+        <h1>Les 10 831 interventions</h1>
+        <p class="lede">
+          Filtrez par législature, groupe, thème ou orateur. Chaque ligne est
+          une intervention contenant au moins une mention validée de
+          « République ». Cliquez sur un nom pour ouvrir sa fiche.
+        </p>
+      </div>
+
+      <form class="filters" id="filters" autocomplete="off">
+        <label class="filter-search">
+          Recherche
+          <input
+            type="search"
+            id="f-search"
+            placeholder="Un mot dans l’extrait, un nom, un thème…"
+          />
+        </label>
+        <label>
+          Législature
+          <select id="f-leg">
+            <option value="all">Toutes</option>
+            <option value="15">15e</option>
+            <option value="16">16e</option>
+          </select>
+        </label>
+        <label>
+          Groupe
+          <select id="f-groupe">
+            <option value="all">Tous</option>
+          </select>
+        </label>
+        <label>
+          Thème
+          <select id="f-theme">
+            <option value="all">Tous</option>
+          </select>
+        </label>
+        <label>
+          Orateur
+          <select id="f-orateur">
+            <option value="all">Tous</option>
+          </select>
+        </label>
+        <label>
+          Occurrences min.
+          <input type="number" id="f-occ" min="1" step="1" placeholder="1" />
+        </label>
+        <div class="filter-actions">
+          <button type="button" class="button button-primary" id="f-apply">
+            Appliquer
+          </button>
+          <button type="button" class="button" id="f-reset">Réinitialiser</button>
+        </div>
+      </form>
+
+      <div class="result-bar">
+        <p id="result-count" aria-live="polite">Chargement…</p>
+        <div class="downloads">
+          <button type="button" class="button button-small" id="download-csv">
+            CSV filtré
+          </button>
+          <button type="button" class="button button-small" id="download-jsonl">
+            JSONL filtré
+          </button>
+        </div>
+      </div>
+
+      <div class="table-wrap table-explorer">
+        <table class="data-table" id="table-interventions">
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Orateur</th>
+              <th scope="col">Groupe</th>
+              <th scope="col">Thème</th>
+              <th scope="col" class="num">Occ.</th>
+              <th scope="col">Extrait</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="6" class="loading-cell">Chargement des données…</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <nav class="pagination" id="pagination" aria-label="Pagination">
+        <button type="button" class="button button-small" id="page-prev">
+          Précédent
+        </button>
+        <span id="page-info"></span>
+        <button type="button" class="button button-small" id="page-next">
+          Suivant
+        </button>
+      </nav>
+
+      <p class="small-note">
+        Les extraits sont coupés automatiquement autour de la première
+        occurrence. Ils peuvent contenir des propos choquants : ils sont
+        restitués dans leur contexte de débat, sans cautionnement.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>
+          <strong>La République à l’Assemblée</strong> · snapshot
+          <span id="footer-version">v1</span> ·
+          <span id="footer-date">date inconnue</span>
+        </p>
+        <p class="footer-links">
+          <a href="index.html">Retour au récit</a>
+          <a href="methode.html">Méthode, sources et limites</a>
+        </p>
+      </div>
+    </footer>
+
+    <dialog id="speaker-dialog" class="dialog">
+      <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+      <div id="speaker-content"></div>
+    </dialog>
+  </body>
+</html>

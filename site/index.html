@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Exploration lexicale des mentions de « République » dans les comptes rendus des débats de l’Assemblée nationale, 2017–2024."
+    />
+    <title>La République à l’Assemblée — qui en parle, de quoi, et quand ?</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script defer src="assets/plotly.min.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body data-page="index">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">R</span>
+          <span>
+            <strong>La République à l’Assemblée</strong>
+            <small>2017–2024 · exploration lexicale</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="#cadrage">Cadrage</a>
+          <a href="#groupes">Groupes</a>
+          <a href="#orateurs">Orateurs</a>
+          <a href="#themes">Thèmes</a>
+          <a href="explorer.html">Explorer</a>
+          <a href="methode.html">Méthode</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="hero shell">
+        <p class="eyebrow">Assemblée nationale · comptes rendus des débats</p>
+        <h1>La République à l’Assemblée</h1>
+        <p class="lede">
+          Qui prononce le mot « République » dans l’hémicycle, à quel propos, et
+          à quel moment ? Une exploration des
+          <strong>10 831 interventions</strong> où le terme apparaît entre 2017
+          et 2024.
+        </p>
+        <p class="disclaimer">
+          Mesure lexicale : ce site compte la présence du mot, pas l’attachement
+          à la République. Les résultats sont exploratoires et ne constituent pas
+          un classement politique.
+        </p>
+
+        <div class="kpis" id="kpis" aria-live="polite">
+          <div class="kpi skeleton"></div>
+          <div class="kpi skeleton"></div>
+          <div class="kpi skeleton"></div>
+          <div class="kpi skeleton"></div>
+        </div>
+      </section>
+
+      <section class="section shell" id="cadrage">
+        <div class="section-head">
+          <p class="section-number">01</p>
+          <div>
+            <h2>Un mot rare, mais pas anecdotique</h2>
+            <p class="section-intro">
+              Deux interventions sur cent mentionnent la République. La
+              fréquence varie fortement selon les périodes et les moments
+              politiques.
+            </p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label>
+            Législature
+            <select id="timeline-leg">
+              <option value="all">15e et 16e</option>
+              <option value="15">15e (2017–2022)</option>
+              <option value="16">16e (2022–2024)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="chart chart-tall" id="chart-timeline" role="img" aria-label="Nombre mensuel d’interventions mentionnant la République"></div>
+
+        <div class="takeaway">
+          <h3>Ce qu’on voit</h3>
+          <p>
+            Les mentions ne sont pas réparties uniformément : elles se
+            concentrent sur certains moments de débat. La 16e législature,
+            plus courte dans le corpus, pèse moins dans le total.
+          </p>
+        </div>
+
+        <details class="method">
+          <summary>Comment on l’a calculé ?</summary>
+          <p>
+            Chaque point correspond à un mois. La hauteur est le nombre
+            d’interventions contenant au moins une mention validée de
+            « République ». Le taux est rapporté au nombre total d’interventions
+            du mois. Les bornes des législatures sont indiquées sur le
+            graphique. <a href="methode.html">Voir la méthode complète</a>.
+          </p>
+        </details>
+      </section>
+
+      <section class="section shell" id="groupes">
+        <div class="section-head">
+          <p class="section-number">02</p>
+          <div>
+            <h2>Les groupes politiques</h2>
+            <p class="section-intro">
+              En volume, le Gouvernement et les grands groupes dominent. En
+              taux, la plupart des groupes se situent entre 1,4 % et 3,0 % sur
+              l’ensemble de la période ; Agir ensemble (5,5 %) fait exception,
+              et les non-inscrits suivent à 3,1 %.
+            </p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label>
+            Législature
+            <select id="groupes-leg">
+              <option value="total">15e et 16e</option>
+              <option value="15">15e</option>
+              <option value="16">16e</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="groupes-small" />
+            Afficher les petits groupes et les orateurs externes
+          </label>
+        </div>
+
+        <div class="chart" id="chart-groupes" role="img" aria-label="Taux d’interventions mentionnant la République par groupe politique"></div>
+        <div class="legend" id="legend-groupes" aria-label="Familles politiques indicatives"></div>
+        <p class="small-note">
+          Les taux sont assortis d’intervalles de confiance à 95 %. Par défaut,
+          les groupes de moins de 1 000 interventions, les orateurs externes et
+          les affiliations non renseignées sont masqués.
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table" id="table-groupes">
+            <thead>
+              <tr>
+                <th scope="col">Groupe</th>
+                <th scope="col" class="num">Interventions</th>
+                <th scope="col" class="num">Avec mention</th>
+                <th scope="col" class="num">Taux</th>
+                <th scope="col" class="num">Diffusion</th>
+                <th scope="col" class="num">Gini</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="takeaway">
+          <h3>Ce qu’on voit</h3>
+          <p>
+            Le Gouvernement est un cas à part : ce n’est pas un parti, et il
+            pèse lourd dans le volume de parole. Les groupes ne sont pas
+            monolithiques : la dispersion interne est souvent plus forte que
+            l’écart entre groupes. Les taux des petits groupes doivent être lus
+            avec leur intervalle de confiance.
+          </p>
+        </div>
+
+        <details class="method">
+          <summary>Comment on l’a calculé ?</summary>
+          <p>
+            Taux = interventions avec mention ÷ interventions du groupe.
+            L’intervalle de confiance à 95 % est calculé avec la méthode de
+            Wilson. La diffusion est la part des orateurs du groupe ayant au
+            moins une mention. Le Gini mesure la concentration des mentions
+            entre orateurs du groupe. Les interventions collectives
+            (« un député du groupe… ») sont exclues des décomptes d’orateurs.
+            <a href="methode.html">Voir la méthode complète</a>.
+          </p>
+        </details>
+      </section>
+
+      <section class="section shell" id="orateurs">
+        <div class="section-head">
+          <p class="section-number">03</p>
+          <div>
+            <h2>Les orateurs</h2>
+            <p class="section-intro">
+              Dix orateurs concentrent environ 15 % des mentions. Le classement
+              change selon que l’on regarde le volume ou la fréquence.
+            </p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label>
+            Catégorie
+            <select id="orateurs-cat">
+              <option value="all">Tous</option>
+              <option value="Parlementaire">Parlementaires</option>
+              <option value="Gouvernement">Gouvernement</option>
+              <option value="Externe">Orateurs externes</option>
+            </select>
+          </label>
+          <label>
+            Seuil minimal d’interventions
+            <select id="orateurs-seuil">
+              <option value="25">25</option>
+              <option value="50" selected>50</option>
+              <option value="100">100</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="chart chart-tall" id="chart-orateurs" role="img" aria-label="Volume et taux de mentions par orateur"></div>
+        <div class="legend" id="legend-orateurs" aria-label="Familles politiques indicatives"></div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Top volume</h3>
+            <p class="panel-note">Interventions avec mention.</p>
+            <ol class="rank-list" id="top-volume"></ol>
+          </div>
+          <div class="panel">
+            <h3>Top taux</h3>
+            <p class="panel-note" id="top-taux-note">Au moins 50 interventions.</p>
+            <ol class="rank-list" id="top-taux"></ol>
+          </div>
+        </div>
+
+        <div class="takeaway">
+          <h3>Ce qu’on voit</h3>
+          <p>
+            Les taux élevés sur de petits volumes doivent être lus avec
+            prudence : un orateur peut mentionner la République vingt fois en
+            cent interventions sans peser lourd dans le débat. Les fiches
+            rappellent systématiquement le nombre d’interventions.
+          </p>
+        </div>
+
+        <details class="method">
+          <summary>Comment on l’a calculé ?</summary>
+          <p>
+            Un orateur est identifié par son identifiant d’acteur. Les
+            interventions collectives sont exclues. Le seuil par défaut est de
+            50 interventions ; il est réglable. Les intervalles de confiance
+            sont des intervalles de Wilson à 95 %. Le taux est le nombre
+            d’interventions avec mention divisé par le nombre d’interventions
+            de l’orateur. <a href="methode.html">Voir la méthode complète</a>.
+          </p>
+        </details>
+      </section>
+
+      <section class="section shell" id="themes">
+        <div class="section-head">
+          <p class="section-number">04</p>
+          <div>
+            <h2>De quoi parle-t-on quand on dit « République » ?</h2>
+            <p class="section-intro">
+              La vie parlementaire, le budget, l’histoire et la mémoire, la
+              religion et la laïcité : les contextes sont très différents.
+            </p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label class="check">
+            <input type="checkbox" id="themes-outliers" checked />
+            Inclure les mentions non classées
+          </label>
+        </div>
+
+        <div class="chart" id="chart-themes" role="img" aria-label="Répartition des mentions par thème"></div>
+
+        <h3 class="subhead">Profils thématiques des groupes</h3>
+        <p class="small-note">
+          Chaque ligne est normalisée : elle montre la part des thèmes dans les
+          mentions du groupe, pas le volume total. Les groupes de moins de 50
+          mentions ne sont pas affichés ; les autres petits groupes doivent être
+          lus avec prudence.
+        </p>
+        <div class="chart chart-tall" id="chart-heatmap" role="img" aria-label="Répartition des thèmes par groupe politique"></div>
+
+        <div class="takeaway">
+          <h3>Ce qu’on voit</h3>
+          <p>
+            Les thèmes sont des catégories de travail issues d’un modèle
+            exploratoire. Plus d’une mention sur cinq reste non classée : le
+            graphique ne dit donc pas tout, et les libellés publics simplifient
+            volontairement les étiquettes de recherche.
+          </p>
+        </div>
+
+        <details class="method">
+          <summary>Comment on l’a calculé ?</summary>
+          <p>
+            Les thèmes proviennent d’un topic modeling BERTopic conduit sur les
+            10 831 interventions. Les catégories de niveau 1 sont utilisées pour
+            la lecture publique ; les libellés de recherche exacts sont
+            disponibles dans la page méthode. Les mentions non classées sont
+            conservées et affichées comme telles.
+            <a href="methode.html">Voir la méthode complète</a>.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>
+          <strong>La République à l’Assemblée</strong> · snapshot
+          <span id="footer-version">v1</span> ·
+          <span id="footer-date">date inconnue</span>
+        </p>
+        <p class="footer-links">
+          <a href="explorer.html">Explorer les interventions</a>
+          <a href="methode.html">Méthode, sources et limites</a>
+        </p>
+      </div>
+    </footer>
+
+    <dialog id="speaker-dialog" class="dialog">
+      <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+      <div id="speaker-content"></div>
+    </dialog>
+  </body>
+</html>
