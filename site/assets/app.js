@@ -23,9 +23,9 @@ const SOBER_BLOC_COLORS = {
 
 const PUNK_BLOC_COLORS = {
   Gauche: "#e6007e",
-  Centre: "#0057ff",
-  Droite: "#00a86b",
-  "Extrême droite": "#6a0dad",
+  Centre: "#ffeb00",
+  Droite: "#0057ff",
+  "Extrême droite": "#330033",
   Gouvernement: "#4d4d4d",
   Autres: "#8a8a00",
   Tous: "#0b0b0b",

@@ -7,18 +7,27 @@
   );
 
   let theme = isLocal ? "punk" : "sobre";
+  let storageAvailable = false;
 
   try {
     if (requested === "punk" || requested === "sobre") {
       localStorage.setItem(KEY, requested);
       theme = requested;
+      storageAvailable = true;
     } else {
       const stored = localStorage.getItem(KEY);
-      if (stored === "punk" || stored === "sobre") theme = stored;
+      if (stored === "punk" || stored === "sobre") {
+        theme = stored;
+        storageAvailable = true;
+      }
     }
-  } catch {
-    if (requested === "punk" || requested === "sobre") theme = requested;
+  } catch (e) {
+    // localStorage pas disponible (cookies bloqués, mode privé, etc.)
+    if (requested === "punk" || requested === "sobre") {
+      theme = requested;
+    }
   }
 
   document.documentElement.dataset.theme = theme;
+  document.documentElement.dataset.storageAvailable = storageAvailable;
 })();
