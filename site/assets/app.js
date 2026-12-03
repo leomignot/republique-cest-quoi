@@ -327,7 +327,7 @@ function speakerDialogHTML(speaker, options = {}) {
       <div class="speaker-kpi">
         <span class="label">Occurrences</span>
         <span class="value">${fmt.format(speaker.n_occ)}</span>
-        <span class="note">${fmt1.format(speaker.mentions_10000_mots)} pour 10 000 mots</span>
+        <span class="note">${fmt1.format(speaker.mentions_10000_mots)} pour 10 000 mots # TODO : pas bon (clean vs brut carac vs mots)</span>
       </div>
     </div>
 

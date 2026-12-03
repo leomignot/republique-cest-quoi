@@ -458,6 +458,7 @@ for id_acteur, sub in prop_sans_pa0.groupby("id_acteur", sort=False):
             "taux": arrondi(100 * k / n if n else 0),
             "taux_ci_low": arrondi(low),
             "taux_ci_high": arrondi(high),
+            # TODO = modifier pour texte clean et mots vs nb signes
             "mentions_10000_mots": arrondi(
                 10000 * sub["nombre_mentions_repu"].sum() / sub["len_texte_brut"].sum()
                 if sub["len_texte_brut"].sum()
