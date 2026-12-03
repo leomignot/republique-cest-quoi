@@ -229,9 +229,9 @@ function initThemeToggle() {
     button.setAttribute("aria-pressed", String(punk));
     button.setAttribute(
       "aria-label",
-      punk ? "Revenir au mode sobre" : "Activer le mode punk",
+      punk ? "Quitter la campagne punk" : "Lancer la campagne punk",
     );
-    if (label) label.textContent = punk ? "Mode sobre" : "Mode punk";
+    if (label) label.textContent = punk ? "Campagne sobre" : "Campagne punk";
   };
 
   sync();

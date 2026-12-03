@@ -22,23 +22,23 @@ python -m http.server 8000 -d site
 Puis ouvrir <http://localhost:8000>. Le double-clic sur `index.html` ne
 fonctionne pas : les navigateurs bloquent la lecture des fichiers JSON locaux.
 
-### Thème punk / acidulé
+### Campagne punk / acidulée
 
 Le site propose deux thèmes visuels :
 
-- **Mode sobre** (défaut en production) : typographie sobre, couleurs neutres
-- **Mode punk** (défaut en local) : esthétique acidulée avec couleurs vives
+- **Campagne sobre** (défaut en production) : typographie sobre, couleurs neutres
+- **Campagne punk** (défaut en local) : esthétique acidulée avec couleurs vives
   (#f1ff3a jaune fluorescent, #c4006b magenta, #0037ff bleu électrique),
   typographie Impact en majuscules, éléments pivotés, ombres agressives
 
-Le thème se change via le bouton **⚡ Mode punk** en haut à droite. Le choix
+Le thème se change via le bouton **⚡ Campagne punk** en haut à droite. Le choix
 est mémorisé dans `localStorage`. On peut forcer un thème via l'URL :
 
 ```bash
-# Mode punk
+# Campagne punk
 http://localhost:8000/index.html?theme=punk
 
-# Mode sobre
+# Campagne sobre
 http://localhost:8000/index.html?theme=sobre
 ```
 
