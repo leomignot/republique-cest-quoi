@@ -25,8 +25,12 @@ fonctionne pas : les navigateurs bloquent la lecture des fichiers JSON locaux.
 ## Mise en ligne (GitHub Pages)
 
 Le workflow `.github/workflows/pages.yml` publie le site à chaque push sur
-`main` modifiant `site/`. Dans GitHub : **Settings → Pages → Source : GitHub
-Actions**. L’URL sera `https://leomignot.github.io/republique-cest-quoi/`.
+`main` modifiant `site/`. Avant le premier déploiement, un administrateur du
+dépôt doit activer Pages dans **Settings → Pages** et sélectionner **GitHub
+Actions** comme source. Le `GITHUB_TOKEN` du workflow ne peut pas activer Pages
+automatiquement. Après cette configuration, relancer le workflow en échec ou le
+lancer depuis l’onglet **Actions**. L’URL sera
+`https://leomignot.github.io/republique-cest-quoi/`.
 
 Les liens du site sont relatifs : il fonctionne donc sous ce sous-dossier.
 L’artefact publié ne contient que les pages, `assets/` et `data/` ; le script
