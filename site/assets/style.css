@@ -188,6 +188,34 @@ strong {
   border-bottom-color: var(--accent);
 }
 
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.38rem 0.65rem;
+  background: var(--card);
+  color: var(--muted);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.theme-toggle-icon {
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
 /* Hero */
 
 .hero {
@@ -1029,6 +1057,481 @@ summary:focus-visible {
   .skeleton {
     animation: none;
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Thème punk / acidulé                                                */
+/* ------------------------------------------------------------------ */
+
+html[data-theme="punk"] {
+  --bg: #f1ff3a;
+  --bg-strong: #e4f42d;
+  --card: #fffef2;
+  --ink: #0b0b0b;
+  --muted: #3a3a1f;
+  --line: #0b0b0b;
+  --line-strong: #0b0b0b;
+  --accent: #c4006b;
+  --accent-ink: #fffef2;
+  --accent-soft: #ffc9e5;
+  --blue: #0037ff;
+  --shadow: 7px 7px 0 #0b0b0b;
+  --radius: 0px;
+  --serif: Impact, "Arial Black", "Helvetica Neue", sans-serif;
+  --sans: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: "SFMono-Regular", "Courier New", monospace;
+  color-scheme: light;
+}
+
+html[data-theme="punk"] body {
+  background-color: var(--bg);
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    rgba(11, 11, 11, 0.14) 1px,
+    transparent 0
+  );
+  background-size: 14px 14px;
+}
+
+html[data-theme="punk"] h1,
+html[data-theme="punk"] h2,
+html[data-theme="punk"] h3,
+html[data-theme="punk"] .brand strong {
+  font-family: var(--serif);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+html[data-theme="punk"] h1 {
+  line-height: 0.92;
+  text-shadow:
+    4px 4px 0 var(--accent-soft),
+    8px 8px 0 rgba(0, 55, 255, 0.18);
+}
+
+html[data-theme="punk"] h2 {
+  text-shadow: 3px 3px 0 rgba(196, 0, 107, 0.16);
+}
+
+html[data-theme="punk"] a {
+  color: var(--accent);
+  text-decoration-thickness: 0.12em;
+}
+
+html[data-theme="punk"] a:hover {
+  color: var(--blue);
+}
+
+html[data-theme="punk"] .site-header {
+  background: var(--ink);
+  border-bottom: 4px solid var(--accent);
+  backdrop-filter: none;
+}
+
+html[data-theme="punk"] .brand,
+html[data-theme="punk"] .brand:hover,
+html[data-theme="punk"] .brand strong {
+  color: var(--bg);
+}
+
+html[data-theme="punk"] .brand small {
+  color: var(--accent-soft);
+  font-family: var(--mono);
+}
+
+html[data-theme="punk"] .brand-mark {
+  width: 42px;
+  height: 42px;
+  border: 3px solid var(--bg);
+  border-radius: 0;
+  background: var(--accent);
+  color: var(--card);
+  box-shadow: 4px 4px 0 var(--bg);
+  transform: rotate(-4deg);
+}
+
+html[data-theme="punk"] .nav a {
+  color: var(--bg);
+  border-bottom-width: 3px;
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+html[data-theme="punk"] .nav a:hover,
+html[data-theme="punk"] .nav a[aria-current="page"] {
+  color: var(--accent-soft);
+  border-bottom-color: var(--accent);
+}
+
+html[data-theme="punk"] .theme-toggle {
+  padding: 0.45rem 0.7rem;
+  background: var(--accent);
+  color: var(--card);
+  border: 3px solid var(--bg);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--bg);
+  font-family: var(--mono);
+  transform: rotate(-2deg);
+}
+
+html[data-theme="punk"] .theme-toggle:hover {
+  background: var(--blue);
+  color: var(--card);
+}
+
+html[data-theme="punk"] .hero {
+  position: relative;
+}
+
+html[data-theme="punk"] .hero::after {
+  content: "MODE PUNK";
+  position: absolute;
+  top: 2.2rem;
+  right: 0;
+  padding: 0.35rem 0.7rem;
+  background: var(--blue);
+  color: var(--card);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  transform: rotate(7deg);
+}
+
+html[data-theme="punk"] .eyebrow {
+  display: inline-block;
+  padding: 0.35rem 0.6rem;
+  background: var(--ink);
+  color: var(--bg);
+  border: 2px solid var(--ink);
+  font-family: var(--mono);
+  transform: rotate(-1deg);
+}
+
+html[data-theme="punk"] .lede,
+html[data-theme="punk"] .prose p,
+html[data-theme="punk"] .prose li,
+html[data-theme="punk"] .definitions dd,
+html[data-theme="punk"] .takeaway p,
+html[data-theme="punk"] .table-explorer .data-table td:last-child {
+  color: var(--ink);
+}
+
+html[data-theme="punk"] .disclaimer {
+  padding: 1rem 1.1rem;
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-left: 10px solid var(--accent);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  transform: rotate(-0.35deg);
+}
+
+html[data-theme="punk"] .kpis {
+  gap: 3px;
+  background: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: var(--shadow);
+}
+
+html[data-theme="punk"] .kpi {
+  background: var(--card);
+}
+
+html[data-theme="punk"] .kpi-value {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 0.95;
+}
+
+html[data-theme="punk"] .kpi-label,
+html[data-theme="punk"] .kpi-note {
+  color: var(--muted);
+  font-family: var(--mono);
+}
+
+html[data-theme="punk"] .section {
+  border-top: 4px solid var(--ink);
+}
+
+html[data-theme="punk"] .section-number {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.12rem 0.4rem;
+  background: var(--ink);
+  color: var(--bg);
+  transform: rotate(-3deg);
+}
+
+html[data-theme="punk"] .section-intro,
+html[data-theme="punk"] .small-note,
+html[data-theme="punk"] .panel-note,
+html[data-theme="punk"] .speaker-meta,
+html[data-theme="punk"] .legend {
+  color: var(--muted);
+}
+
+html[data-theme="punk"] .controls,
+html[data-theme="punk"] .filters {
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+html[data-theme="punk"] select,
+html[data-theme="punk"] input[type="search"],
+html[data-theme="punk"] input[type="number"] {
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  font-family: var(--mono);
+}
+
+html[data-theme="punk"] select:focus,
+html[data-theme="punk"] input[type="search"]:focus,
+html[data-theme="punk"] input[type="number"]:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+  box-shadow: 3px 3px 0 var(--accent-soft);
+}
+
+html[data-theme="punk"] .chart {
+  padding: 0.5rem 0.5rem 0;
+  background: var(--card);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow);
+}
+
+html[data-theme="punk"] .legend-swatch {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+}
+
+html[data-theme="punk"] .takeaway {
+  background: var(--ink);
+  border: 3px solid var(--ink);
+  border-left: 10px solid var(--accent);
+  border-radius: 0;
+  box-shadow: var(--shadow);
+  color: var(--card);
+}
+
+html[data-theme="punk"] .takeaway h3 {
+  color: var(--bg);
+}
+
+html[data-theme="punk"] .takeaway p {
+  color: var(--card);
+}
+
+html[data-theme="punk"] .method {
+  border-top: 2px dashed var(--ink);
+}
+
+html[data-theme="punk"] .method summary {
+  color: var(--accent);
+  font-family: var(--mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+html[data-theme="punk"] .table-wrap {
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+html[data-theme="punk"] .data-table th {
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--mono);
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.6rem 0.5rem;
+}
+
+html[data-theme="punk"] .data-table th,
+html[data-theme="punk"] .data-table td {
+  border-bottom: 2px solid var(--ink);
+}
+
+html[data-theme="punk"] .data-table td {
+  padding: 0.5rem;
+}
+
+html[data-theme="punk"] .data-table tbody tr:hover {
+  background: var(--accent-soft);
+  transform: scale(1.01);
+}
+
+html[data-theme="punk"] .data-table tbody tr {
+  transition: all 0.1s ease;
+}
+
+html[data-theme="punk"] .panel,
+html[data-theme="punk"] .snapshot {
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+html[data-theme="punk"] .rank-list li {
+  border-bottom: 1px dashed var(--ink);
+}
+
+html[data-theme="punk"] .rank-list button,
+html[data-theme="punk"] .speaker-link {
+  color: var(--accent);
+  text-decoration-thickness: 0.12em;
+}
+
+html[data-theme="punk"] .dialog {
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 10px 10px 0 var(--ink);
+}
+
+html[data-theme="punk"] .dialog::backdrop {
+  background:
+    radial-gradient(
+      circle at 1px 1px,
+      rgba(241, 255, 58, 0.18) 1px,
+      transparent 0
+    ),
+    rgba(11, 11, 11, 0.78);
+  background-size: 12px 12px, 100% 100%;
+  backdrop-filter: none;
+}
+
+html[data-theme="punk"] .dialog-close {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--accent);
+  color: var(--card);
+}
+
+html[data-theme="punk"] .speaker-kpi {
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 0;
+}
+
+html[data-theme="punk"] .speaker-kpi .value {
+  font-family: var(--serif);
+}
+
+html[data-theme="punk"] .snippet {
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-left: 8px solid var(--accent);
+}
+
+html[data-theme="punk"] .button {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--mono);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+html[data-theme="punk"] .button:hover {
+  background: var(--accent-soft);
+}
+
+html[data-theme="punk"] .button-primary {
+  background: var(--accent);
+  color: var(--card);
+}
+
+html[data-theme="punk"] .button-primary:hover {
+  background: var(--blue);
+  color: var(--card);
+}
+
+html[data-theme="punk"] .site-footer {
+  border-top: 4px solid var(--accent);
+  background: var(--ink);
+  color: var(--bg);
+}
+
+html[data-theme="punk"] .site-footer a {
+  color: var(--accent-soft);
+}
+
+html[data-theme="punk"] .site-footer a:hover {
+  color: var(--bg);
+}
+
+html[data-theme="punk"] .skeleton {
+  background: linear-gradient(90deg, #e4f42d 25%, #f1ff3a 50%, #e4f42d 75%);
+  background-size: 200% 100%;
+}
+
+html[data-theme="punk"] input[type="checkbox"] {
+  accent-color: var(--accent);
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 2px solid var(--ink);
+  cursor: pointer;
+}
+
+html[data-theme="punk"] input[type="checkbox"]:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+html[data-theme="punk"] label {
+  font-weight: 500;
+}
+
+html[data-theme="punk"] .check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 720px) {
+  html[data-theme="punk"] .hero::after {
+    display: none;
+  }
+}
+
+/* Animation punk skeleton */
+@keyframes punk-pulse {
+  0%, 100% {
+    background-position: 200% 100%;
+  }
+  50% {
+    background-position: 0% 100%;
+  }
+}
+
+html[data-theme="punk"] .skeleton {
+  animation: punk-pulse 1.5s ease-in-out infinite;
+}
+
+/* Hover effects acidulés */
+html[data-theme="punk"] .kpi:hover {
+  transform: scale(1.02) rotate(-0.5deg);
+  transition: all 0.2s ease;
+}
+
+html[data-theme="punk"] .panel:hover {
+  transform: translateY(-2px);
+  transition: all 0.15s ease;
+  box-shadow: 5px 5px 0 var(--ink);
 }
 
 @media print {

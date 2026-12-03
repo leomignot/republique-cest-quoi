@@ -11,7 +11,7 @@ const fmt2 = new Intl.NumberFormat("fr-FR", {
   maximumFractionDigits: 2,
 });
 
-const BLOC_COLORS = {
+const SOBER_BLOC_COLORS = {
   Gauche: "#a92424",
   Centre: "#c98a1e",
   Droite: "#1f57ac",
@@ -20,6 +20,29 @@ const BLOC_COLORS = {
   Autres: "#9a948a",
   Tous: "#1f1e1b",
 };
+
+const PUNK_BLOC_COLORS = {
+  Gauche: "#e6007e",
+  Centre: "#0057ff",
+  Droite: "#00a86b",
+  "Extrême droite": "#6a0dad",
+  Gouvernement: "#4d4d4d",
+  Autres: "#8a8a00",
+  Tous: "#0b0b0b",
+};
+
+const BLOC_COLORS = { ...SOBER_BLOC_COLORS };
+
+function applyThemePalette() {
+  Object.assign(
+    BLOC_COLORS,
+    document.documentElement.dataset.theme === "punk"
+      ? PUNK_BLOC_COLORS
+      : SOBER_BLOC_COLORS,
+  );
+}
+
+applyThemePalette();
 
 const PAGE_SIZE = 50;
 const SMALL_GROUP_THRESHOLD = 1000;
@@ -186,6 +209,45 @@ function initFooter(meta) {
   const date = $("#footer-date");
   if (version) version.textContent = meta.version || "v1";
   if (date) date.textContent = formatLongDate(meta.generated_at);
+}
+
+function refreshThemeCharts() {
+  if (document.body.dataset.page !== "index" || !state.groupes) return;
+  renderTimeline($("#timeline-leg")?.value || "all");
+  renderGroupes();
+  renderOrateurs();
+  renderThemes();
+}
+
+function initThemeToggle() {
+  const button = $("#theme-toggle");
+  if (!button) return;
+  const label = button.querySelector(".theme-toggle-label");
+
+  const sync = () => {
+    const punk = document.documentElement.dataset.theme === "punk";
+    button.setAttribute("aria-pressed", String(punk));
+    button.setAttribute(
+      "aria-label",
+      punk ? "Revenir au mode sobre" : "Activer le mode punk",
+    );
+    if (label) label.textContent = punk ? "Mode sobre" : "Mode punk";
+  };
+
+  sync();
+  button.addEventListener("click", () => {
+    const next =
+      document.documentElement.dataset.theme === "punk" ? "sobre" : "punk";
+    document.documentElement.dataset.theme = next;
+    try {
+      localStorage.setItem("repu-theme", next);
+    } catch {
+      /* stockage indisponible : le thème reste actif pour la session */
+    }
+    applyThemePalette();
+    sync();
+    refreshThemeCharts();
+  });
 }
 
 function groupLabel(raw) {
@@ -1331,6 +1393,7 @@ async function initMethode() {
 /* ------------------------------------------------------------------ */
 
 document.addEventListener("DOMContentLoaded", async () => {
+  initThemeToggle();
   const page = document.body.dataset.page;
   try {
     if (page === "index") await initIndex();

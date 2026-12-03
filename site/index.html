@@ -8,6 +8,7 @@
       content="Exploration lexicale des mentions de « République » dans les comptes rendus des débats de l’Assemblée nationale, 2017–2024."
     />
     <title>La République à l’Assemblée — qui en parle, de quoi, et quand ?</title>
+    <script src="assets/theme.js"></script>
     <link rel="stylesheet" href="assets/style.css" />
     <script defer src="assets/plotly.min.js"></script>
     <script defer src="assets/app.js"></script>
@@ -32,6 +33,16 @@
           <a href="explorer.html">Explorer</a>
           <a href="methode.html">Méthode</a>
         </nav>
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Activer le mode punk"
+        >
+          <span class="theme-toggle-icon" aria-hidden="true">⚡</span>
+          <span class="theme-toggle-label">Mode punk</span>
+        </button>
       </div>
     </header>
 
@@ -40,13 +51,13 @@
         <p class="eyebrow">Assemblée nationale · comptes rendus des débats</p>
         <h1>La République à l’Assemblée</h1>
         <p class="lede">
-          Qui prononce le mot « République » dans l’hémicycle, à quel propos, et
+          Qui mobilise la famille de mots « République » dans l’hémicycle, à quel propos, et
           à quel moment ? Une exploration des
           <strong>10 831 interventions</strong> où le terme apparaît entre 2017
           et 2024.
         </p>
         <p class="disclaimer">
-          Mesure lexicale : ce site compte la présence du mot, pas l’attachement
+          Mesure lexicale : ce site compte la présence de la famille de mots, pas l’attachement
           à la République. Les résultats sont exploratoires et ne constituent pas
           un classement politique.
         </p>
@@ -138,7 +149,7 @@
         <div class="chart" id="chart-groupes" role="img" aria-label="Taux d’interventions mentionnant la République par groupe politique"></div>
         <div class="legend" id="legend-groupes" aria-label="Familles politiques indicatives"></div>
         <p class="small-note">
-          Les taux sont assortis d’intervalles de confiance à 95 %. Par défaut,
+          Les taux sont assortis d’intervalles de confiance à 95 % (#TODO : même si ça ne sert à rien). Par défaut,
           les groupes de moins de 1 000 interventions, les orateurs externes et
           les affiliations non renseignées sont masqués.
         </p>
@@ -165,8 +176,7 @@
             Le Gouvernement est un cas à part : ce n’est pas un parti, et il
             pèse lourd dans le volume de parole. Les groupes ne sont pas
             monolithiques : la dispersion interne est souvent plus forte que
-            l’écart entre groupes. Les taux des petits groupes doivent être lus
-            avec leur intervalle de confiance.
+            l’écart entre groupes.
           </p>
         </div>
 
@@ -175,7 +185,7 @@
           <p>
             Taux = interventions avec mention ÷ interventions du groupe.
             L’intervalle de confiance à 95 % est calculé avec la méthode de
-            Wilson. La diffusion est la part des orateurs du groupe ayant au
+            Wilson (même si ça ne sert à rien). La diffusion est la part des orateurs du groupe ayant au
             moins une mention. Le Gini mesure la concentration des mentions
             entre orateurs du groupe. Les interventions collectives
             (« un député du groupe… ») sont exclues des décomptes d’orateurs.
