@@ -137,6 +137,7 @@ def git_value(*args: str) -> str:
         return "unknown"
 
 
+# TODO : aviser mais s'en tape un peu en population réelle complète
 def wilson_ci(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
     """Intervalle de confiance de Wilson (95 %) pour une proportion, en %."""
     if n <= 0:
@@ -156,7 +157,9 @@ def gini(values: pd.Series) -> float:
     x = x[x >= 0]
     x.sort()
     n = len(x)
-    return float((2 * (pd.Series(range(1, n + 1)) * x).sum()) / (n * x.sum()) - (n + 1) / n)
+    return float(
+        (2 * (pd.Series(range(1, n + 1)) * x).sum()) / (n * x.sum()) - (n + 1) / n
+    )
 
 
 def arrondi(value: float, digits: int = 3) -> float:
@@ -169,6 +172,10 @@ def label_groupe(groupe: str) -> dict[str, str]:
 
 def label_theme(theme: str) -> dict[str, str]:
     return THEME_LABELS.get(theme, {**THEME_FALLBACK, "research": theme})
+
+
+# TODO: le faire mais que sur match valide, et pas sur le texte entier (extrait)
+# sinon on peut avoir des snippets hors contexte.
 
 
 def make_snippet(text: object, width: int = 130) -> str:
@@ -294,7 +301,9 @@ mentions["niveau1"] = mentions["niveau1"].fillna("-1_Outliers")
 mentions["niveau2"] = mentions["niveau2"].fillna("-1_Outliers")
 
 # Contrôles de base
-assert len(mentions) == len(topics), "Mentions et thèmes n'ont pas le même nombre de lignes."
+assert len(mentions) == len(topics), (
+    "Mentions et thèmes n'ont pas le même nombre de lignes."
+)
 assert int(prop["repu_match_valide"].sum()) == len(mentions), (
     "Le nombre de mentions du fichier proportion ne correspond pas au fichier 3_1."
 )
@@ -320,9 +329,11 @@ for groupe, sub in prop.groupby("groupe", sort=False):
             continue
         n = len(part)
         k = int(part["repu_match_valide"].sum())
-        speakers = part[part["id_acteur"] != "PA0"].groupby("id_acteur")[
-            "repu_match_valide"
-        ].agg(["size", "sum"])
+        speakers = (
+            part[part["id_acteur"] != "PA0"]
+            .groupby("id_acteur")["repu_match_valide"]
+            .agg(["size", "sum"])
+        )
         low, high = wilson_ci(k, n)
         label = label_groupe(groupe)
         groupes.append(
@@ -353,9 +364,11 @@ for leg in ["total", 15, 16]:
     part = prop if leg == "total" else prop[prop["legislature"] == leg]
     n = len(part)
     k = int(part["repu_match_valide"].sum())
-    speakers = part[part["id_acteur"] != "PA0"].groupby("id_acteur")[
-        "repu_match_valide"
-    ].agg(["size", "sum"])
+    speakers = (
+        part[part["id_acteur"] != "PA0"]
+        .groupby("id_acteur")["repu_match_valide"]
+        .agg(["size", "sum"])
+    )
     low, high = wilson_ci(k, n)
     groupes.append(
         {
@@ -487,9 +500,7 @@ n_tot = len(topics)
 themes_n1: list[dict] = []
 for theme, n in niveau1_counts.items():
     sub = topics[topics["niveau1"] == theme]
-    by_leg = {
-        str(leg): int((sub["legislature"] == leg).sum()) for leg in [15, 16]
-    }
+    by_leg = {str(leg): int((sub["legislature"] == leg).sum()) for leg in [15, 16]}
     by_groupe = {
         str(g): int((sub["groupe"] == g).sum())
         for g in sub["groupe"].value_counts().index
@@ -511,9 +522,7 @@ niveau2_counts = topics["niveau2"].value_counts().head(40)
 themes_n2 = [
     {
         "id": str(theme),
-        "parent": str(
-            topics.loc[topics["niveau2"] == theme, "niveau1"].mode().iat[0]
-        ),
+        "parent": str(topics.loc[topics["niveau2"] == theme, "niveau1"].mode().iat[0]),
         "n": int(n),
         "part": arrondi(100 * n / n_tot),
     }
@@ -544,7 +553,11 @@ for g in groupes_heatmap:
 print("Chronologie…")
 chrono_global = (
     prop.groupby("mois")
-    .agg(n=("uid", "size"), n_avec=("repu_match_valide", "sum"), n_occ=("nombre_mentions_repu", "sum"))
+    .agg(
+        n=("uid", "size"),
+        n_avec=("repu_match_valide", "sum"),
+        n_occ=("nombre_mentions_repu", "sum"),
+    )
     .reset_index()
 )
 chronologie = {
@@ -666,16 +679,19 @@ write_json(DATA_OUT / "meta.json", meta)
 write_json(DATA_OUT / "labels.json", labels)
 write_json(DATA_OUT / "groupes.json", groupes)
 write_json(DATA_OUT / "orateurs.json", orateurs)
-write_json(DATA_OUT / "themes.json", {
-    "niveau1": themes_n1,
-    "niveau2": themes_n2,
-    "heatmap": {
-        "groupes": groupes_heatmap,
-        "themes": themes_heatmap,
-        "values": matrice,
+write_json(
+    DATA_OUT / "themes.json",
+    {
+        "niveau1": themes_n1,
+        "niveau2": themes_n2,
+        "heatmap": {
+            "groupes": groupes_heatmap,
+            "themes": themes_heatmap,
+            "values": matrice,
+        },
+        "n_total": int(n_tot),
     },
-    "n_total": int(n_tot),
-})
+)
 write_json(DATA_OUT / "chronologie.json", chronologie)
 
 with (DATA_OUT / "interventions.jsonl").open("w", encoding="utf-8") as f:
@@ -713,9 +729,7 @@ except Exception as exc:  # pragma: no cover
 # ## Validation finale
 
 # %%
-taille_mo = sum(
-    p.stat().st_size for p in DATA_OUT.glob("*") if p.is_file()
-) / (1024**2)
+taille_mo = sum(p.stat().st_size for p in DATA_OUT.glob("*") if p.is_file()) / (1024**2)
 print("\n=== Validation ===")
 print(f"interventions totales : {meta['n_interventions']:,}")
 print(f"avec mention          : {meta['n_avec_mention']:,}")
