@@ -52,5 +52,6 @@ NOTE : certains commentaires/données sont écrits en dur dans le html, attentio
 
 - se passer du fichier mention
 - calculer comme il faut ocurence par mots ou supprimer
+- aviser si seuil minimal pour intervention et/ou pour mention répu, etc.
 - ajouter le niv 2 du TM
 - etc.
