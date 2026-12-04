@@ -54,6 +54,8 @@ Il écrit :
 Plotly.js est embarqué dans `site/assets/plotly.min.js` pour permettre un
 fonctionnement hors ligne.
 
+NOTE : certains commentaires/données sont écrits en dur dans le html, attention si regénération complète des données qui changeraient des éléments (X % mentions par top X orateurs, etc.)
+
 ## Structure
 
 ```text
