@@ -4,6 +4,9 @@ Mini-site de démonstration pour explorer les mentions du mot « République »
 dans les comptes rendus des débats de l’Assemblée nationale (15e et 16e
 législatures, 2017 – juin 2024).
 
+Un avertissement figure sur chaque page : les calculs de cette démonstration
+ne sont pas fiables.
+
 Le site est entièrement statique : HTML, CSS, JavaScript et Plotly.js. Aucun
 serveur applicatif n’est nécessaire ; les données sont pré-calculées par
 `site/export_site.py` et stockées dans `site/data/`.

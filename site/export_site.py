@@ -35,6 +35,7 @@ ROOT = SITE.parent
 DATA_OUT = SITE / "data"
 ASSETS = SITE / "assets"
 
+# TODO : se contenter du seul 3_1_df_repu_proportion.csv, et calculer mention avec filtre
 PATH_PROPORTION = ROOT / "data/interim/3_1_df_repu_proportion.csv"
 PATH_MENTIONS = ROOT / "data/interim/3_1_df_repu.csv"
 PATH_TOPICS = ROOT / "models/bertopic/df_with_topics.csv"
