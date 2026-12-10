@@ -114,9 +114,10 @@ def run_embedding_production():
     client = Client(host=OLLAMA_HOST)
 
     MODEL_NAME = "qwen3-embedding:8b"
-    # valeur documentée par Qwen, pas identique métadonnées Ollama/trasnformers HF
+    QWEN3_EMBEDDING_RECOMMENDED_MAX = 32768  # valeur documentée par Qwen
+    # pas identique métadonnées Ollama/transformers HF
+    # et ici celle par défaut est conservée car plus prudente
     # (cf. section scan ci-dessous)
-    QWEN3_EMBEDDING_RECOMMENDED_MAX = 32768
 
     BATCH_SIZE = 16  # ou monter à 32
     MAX_RETRIES = 3
